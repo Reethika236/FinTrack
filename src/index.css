@@ -1,0 +1,93 @@
+
+body {
+  background-color: #f4f6fb;
+  font-family: 'Inter', sans-serif;
+}
+
+
+.summary-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.summary-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+
+.txn-table tbody tr {
+  transition: background 0.15s ease;
+}
+.txn-table tbody tr:hover {
+  background-color: #f0f4ff;
+}
+
+
+body.dark-mode {
+  background-color: #0f1117;
+  color: #e2e8f0;
+}
+body.dark-mode .card,
+body.dark-mode .table,
+body.dark-mode .navbar,
+body.dark-mode .sidebar {
+  background-color: #1a1f2e !important;
+  color: #e2e8f0 !important;
+  border-color: #2d3748 !important;
+}
+body.dark-mode .table > :not(caption) > * > * {
+  background-color: #1a1f2e;
+  color: #e2e8f0;
+  border-color: #2d3748;
+}
+body.dark-mode .form-control,
+body.dark-mode .form-select {
+  background-color: #2d3748;
+  color: #e2e8f0;
+  border-color: #4a5568;
+}
+body.dark-mode .text-muted {
+  color: #a0aec0 !important;
+}
+body.dark-mode .btn-outline-secondary {
+  color: #a0aec0;
+  border-color: #4a5568;
+}
+
+/* Sidebar */
+.sidebar {
+  min-height: 100vh;
+  width: 220px;
+  background: #fff;
+  border-right: 1px solid #e9ecef;
+}
+.sidebar .nav-link {
+  color: #6c757d;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 2px;
+  font-size: 14px;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+  background: #f0f4ff;
+  color: #4361ee;
+  font-weight: 500;
+}
+
+/* Insight cards */
+.insight-card {
+  border-left: 4px solid #4361ee;
+}
+
+/* Badge styles */
+.badge-income { background-color: #d1fae5; color: #065f46; }
+.badge-expense { background-color: #fee2e2; color: #991b1b; }
+
+/* CSV button animation */
+.btn-export:active {
+  transform: scale(0.97);
+}
+
+@media (max-width: 768px) {
+  .sidebar { display: none; }
+}
